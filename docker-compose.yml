@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  postgres_db:
+    image: postgres:16
+    container_name: banking_postgres
+    environment:
+      POSTGRES_DB: banking_fraud
+      POSTGRES_PASSWORD: postgres_password
+    ports:
+      - "5432:5432"
+
+  fraud_scheduler:
+    build: .
+    container_name: fraud_analytics_cron
+    environment:
+      DB_HOST: postgres_db
+      DB_NAME: banking_fraud
+      DB_PASS: postgres_password
+      REFRESH_INTERVAL: 60
+    depends_on:
+      - postgres_db

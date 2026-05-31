@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/Constraints.sql" value="508bc003-361b-4615-a8a4-5d968191b7b1" />
+    <file url="file://$PROJECT_DIR$/Functions.sql" value="508bc003-361b-4615-a8a4-5d968191b7b1" />
+    <file url="file://$PROJECT_DIR$/Triggers.sql" value="508bc003-361b-4615-a8a4-5d968191b7b1" />
+    <file url="file://$PROJECT_DIR$/Views.sql" value="508bc003-361b-4615-a8a4-5d968191b7b1" />
+    <file url="file://$PROJECT_DIR$/demo_queries.sql" value="508bc003-361b-4615-a8a4-5d968191b7b1" />
+    <file url="file://$PROJECT_DIR$/materialized view.sql" value="508bc003-361b-4615-a8a4-5d968191b7b1" />
+    <file url="file://$PROJECT_DIR$/tables creation.sql" value="508bc003-361b-4615-a8a4-5d968191b7b1" />
+  </component>
+</project>
